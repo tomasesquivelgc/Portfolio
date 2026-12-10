@@ -61,9 +61,13 @@ const FeaturedProject = ({ project, alignRight }) => {
         }`}
       >
         <h4 className="text-3xl text-left text-argBlue py-1 hover:text-magnolia">
-          <a href={project.link} target="_blank" rel="noopener noreferrer">
-            {project.title}
-          </a>
+          {(project.link || project.codeLink) ? (
+            <a href={project.link || project.codeLink} target="_blank" rel="noopener noreferrer">
+              {project.title}
+            </a>
+          ) : (
+            project.title
+          )}
         </h4>
 
         <p className="px-3 py-2 leading-snug text-left border-l-[3px] border-l-[#3b82f6] bg-[rgba(15,23,42,0.75)] backdrop-blur rounded-r-md">
@@ -85,24 +89,25 @@ const FeaturedProject = ({ project, alignRight }) => {
               href={project.link}
               target="_blank"
               rel="noreferrer"
+              aria-label={`${project.title} live site`}
               className="text-argBlue text-xl"
             >
               <FaExternalLinkAlt />
             </motion.a>
           )}
 
-          {project.link && (
+          {project.codeLink && (
             <motion.a
               whileHover={{ scale: 1.5, color: '#FCF7FF' }}
-              href={project.link}
+              href={project.codeLink}
               target="_blank"
               rel="noreferrer"
+              aria-label={`${project.title} source code`}
               className="text-argBlue text-xl"
             >
-              <FaExternalLinkAlt />
+              <FaGithub />
             </motion.a>
           )}
-          
         </div>
       </div>
     </div>
@@ -119,8 +124,8 @@ FeaturedProject.propTypes = {
     title: PropTypes.string.isRequired,
     description: PropTypes.string.isRequired,
     image: PropTypes.string.isRequired,
-    link: PropTypes.string.isRequired,
-    codeLink: PropTypes.string.isRequired,
+    link: PropTypes.string,
+    codeLink: PropTypes.string,
     technologies: PropTypes.arrayOf(PropTypes.string).isRequired,
   }).isRequired,
   alignRight: PropTypes.bool,

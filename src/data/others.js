@@ -1,10 +1,9 @@
 const moreProjects = [
-    {
-    title: 'Game Sales Hunter',
-    technologies: ['Javascript', 'React', 'Redux', 'API'],
-    description: 'App that uses CheapShark Api to find the best deals on games. The user can search, browse and redirect to the steam store to buy the game.',
-    link: 'https://monumental-raindrop-ef8680.netlify.app',
-    codeLink: 'https://github.com/tomasesquivelgc/Games-Sales-Hunter',
+  {
+    title: 'Book a Car',
+    technologies: ['Ruby', 'Rails', 'PostgreSQL', 'React', 'Redux'],
+    link: 'https://github.com/tomasesquivelgc/book-car',
+    description: 'Full-stack app built with Ruby on Rails and React/Redux. The user can book a car for a specific date and time, as well as see the available cars and their details. The user can also see the available cities to rent. Admins can add new cars as well as delete them.',
   },
   {
     title: 'Advanced Note Taker',
@@ -19,6 +18,13 @@ const moreProjects = [
     description: 'Calculate the golden ratio of a number and use it as reference for your font sizes.',
     link: 'https://clever-beignet-177e33.netlify.app',
     codeLink: 'https://github.com/tomasesquivelgc/Golden-ratio-fonts',
+  },
+  {
+    title: 'Game Sales Hunter',
+    technologies: ['Javascript', 'React', 'Redux', 'API'],
+    description: 'App that uses CheapShark Api to find the best deals on games. The user can search, browse and redirect to the steam store to buy the game.',
+    link: 'https://monumental-raindrop-ef8680.netlify.app',
+    codeLink: 'https://github.com/tomasesquivelgc/Games-Sales-Hunter',
   },
   {
     title: 'Sound of Anemoia',
