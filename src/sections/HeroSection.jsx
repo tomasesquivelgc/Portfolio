@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion';
-import { FaMedium, FaGithub, FaLinkedin } from 'react-icons/fa6';
+import { FaGithub, FaLinkedin } from 'react-icons/fa6';
 import Constellation from '../components/Constellation';
 
 function HeroSection() {
@@ -32,12 +32,17 @@ function HeroSection() {
         initial={{ opacity: 0, y: 50 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 1, delay: 1 }}
-        className="relative z-10 w-full flex justify-center"
+        className="relative z-10 w-full flex flex-col items-center"
       >
         <p className="py-3 md:text-l opacity-80 w-full md:w-1/2 font-medium">
-          With a passion for technology and innovation, my goal is to create amazing
-          digital experiences that bring value to people&apos;s lives.
+          I create tools for your business
         </p>
+        <a
+          href="mailto:tomasesquivel@yahoo.com"
+          className="text-argBlue font-medium hover:text-magnolia"
+        >
+          tomasesquivel@yahoo.com
+        </a>
       </motion.div>
       <div className="relative z-10 flex gap-4 justify-center text-2xl py-1">
 
@@ -70,22 +75,6 @@ function HeroSection() {
             className="text-argBlue"
           >
             <FaGithub />
-          </motion.a>
-        </motion.div>
-
-        <motion.div
-          initial={{ opacity: 0, y: 50 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 1, delay: 2.5 }}
-        >
-          <motion.a
-            whileHover={{ scale: 1.5, color: '#FCF7FF' }}
-            href="https://medium.com/@tomasesquivel"
-            target="_blank"
-            rel="noreferrer"
-            className="text-argBlue"
-          >
-            <FaMedium />
           </motion.a>
         </motion.div>
 

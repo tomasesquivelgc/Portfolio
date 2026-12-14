@@ -108,6 +108,19 @@ const FeaturedProject = ({ project, alignRight }) => {
               <FaGithub />
             </motion.a>
           )}
+
+          {project.apiLink && (
+            <motion.a
+              whileHover={{ scale: 1.08, color: '#FCF7FF' }}
+              href={project.apiLink}
+              target="_blank"
+              rel="noreferrer"
+              aria-label={`${project.title} API source`}
+              className="text-argBlue text-sm font-medium self-center"
+            >
+              API
+            </motion.a>
+          )}
         </div>
       </div>
     </div>
@@ -126,6 +139,7 @@ FeaturedProject.propTypes = {
     image: PropTypes.string.isRequired,
     link: PropTypes.string,
     codeLink: PropTypes.string,
+    apiLink: PropTypes.string,
     technologies: PropTypes.arrayOf(PropTypes.string).isRequired,
   }).isRequired,
   alignRight: PropTypes.bool,

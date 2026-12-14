@@ -1,7 +1,7 @@
 import { motion, useInView } from 'framer-motion';
 import { useRef } from 'react';
 import ContactForm from '../components/Contact/ContactForm';
-import { FaMedium, FaGithub, FaLinkedin } from 'react-icons/fa6';
+import { FaGithub, FaLinkedin } from 'react-icons/fa6';
 
 function ContactSection() {
   const ref = useRef(null);
@@ -25,7 +25,11 @@ function ContactSection() {
           transition={{ duration: 0.5, delay: 0.2 }}
           className="max-w-md text-left text-lg leading-snug"
         >
-          I&apos;m looking to put my skills to good use on an interesting project, so if you&apos;re interested in building something with me go ahead and E-mail me!
+          I&apos;m looking to put my skills to good use on an interesting project, so if you&apos;re interested in building something with me go ahead and email me at
+          {' '}
+          <a href="mailto:tomasesquivel@yahoo.com" className="text-argBlue hover:text-magnolia">
+            tomasesquivel@yahoo.com
+          </a>
         </motion.p>
         <motion.p
           initial={{ opacity: 0, x: -50 }}
@@ -66,22 +70,6 @@ function ContactSection() {
             className="flex h-12 w-12 items-center justify-center rounded-full bg-white/5 text-argBlue transition-colors hover:bg-argBlue/20 hover:text-magnolia"
           >
             <FaGithub />
-          </motion.a>
-        </motion.div>
-
-        <motion.div
-          initial={{ opacity: 0, y: 50 }}
-          animate={inView ? { opacity: 1, y: 0 } : { opacity: 0, y: 50 }} // Animate based on inView
-          transition={{ duration: 1, delay: 1.3 }}
-        >
-          <motion.a
-            whileHover={{ scale: 1.08 }}
-            href="https://medium.com/@tomasesquivel"
-            target="_blank"
-            rel="noreferrer"
-            className="flex h-12 w-12 items-center justify-center rounded-full bg-white/5 text-argBlue transition-colors hover:bg-argBlue/20 hover:text-magnolia"
-          >
-            <FaMedium />
           </motion.a>
         </motion.div>
 
