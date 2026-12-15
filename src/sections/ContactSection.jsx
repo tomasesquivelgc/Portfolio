@@ -8,7 +8,7 @@ function ContactSection() {
   const inView = useInView(ref, { once: true }); // Trigger animation only once
 
   return (
-    <section id="contact" ref={ref} className="bg-richBlack flex min-h-screen flex-col items-center justify-start px-6 py-20 sm:px-10 md:px-20 lg:px-32 xl:px-48">
+    <section id="contact" ref={ref} className="bg-richBlack flex min-h-screen max-w-full overflow-x-clip flex-col items-center justify-start px-6 py-20 sm:px-10 md:px-20 lg:px-32 xl:px-48">
       <div className="flex w-full max-w-6xl flex-col gap-8 py-3 md:flex-row md:items-start md:gap-12">
         <div className="flex w-full flex-col gap-4 md:w-1/2">
         <motion.h2

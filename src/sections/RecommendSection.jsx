@@ -151,7 +151,7 @@ const Recommend = () => {
   return (
     <section
       id="recommendations"
-      className="relative isolate bg-night min-h-screen flex flex-col justify-center text-center py-20"
+      className="relative isolate bg-night min-h-screen flex flex-col justify-center text-center py-20 w-full min-w-0 max-w-full overflow-x-clip"
     >
       <Constellation id="recommendations-stars" variant="field" />
       <h2 className="relative z-10 font-medium text-3xl md:text-5xl text-center">
@@ -163,7 +163,7 @@ const Recommend = () => {
 
       <div
         ref={viewportRef}
-        className={`relative z-10 w-full overflow-hidden select-none touch-pan-y ${trackClass}`}
+        className={`relative z-10 min-w-0 w-full max-w-full overflow-x-clip select-none touch-pan-y ${trackClass}`}
       >
         <motion.div
           ref={containerRef}

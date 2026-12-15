@@ -4,7 +4,7 @@ import Constellation from '../components/Constellation';
 
 function HeroSection() {
   return (
-    <section id="home" className="relative isolate bg-night min-h-screen flex flex-col justify-center text-center px-10 py-20 md:px-16 lg:px-32 items-center">
+    <section id="home" className="relative isolate bg-night min-h-screen max-w-full overflow-x-clip flex flex-col justify-center text-center px-10 py-20 md:px-16 lg:px-32 items-center">
       <Constellation id="hero-stars" variant="field" />
       <div className="relative z-10">
         <motion.h1
